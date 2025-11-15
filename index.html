@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="quiz-container">
+        <h1 class="quiz-title">Simple Quiz</h1>
+
+        <div class="question-box">
+            <p id="ques" class="question">Which is the smallest planet in our solar system?</p>
+
+            <ul class="options">
+                <li><label><input class="inputs" type="radio" name="q1" value="a"> <span></span></label></li>
+                <li><label><input class="inputs" type="radio" name="q1" value="b"> <span></span></label></li>
+                <li><label><input class="inputs" type="radio" name="q1" value="c"> <span></span></label></li>
+                <li><label><input class="inputs" type="radio" name="q1" value="d"> <span></span></label></li>
+            </ul>
+
+        </div>
+
+        <div class="controls">
+            <button class="btn">Previous</button>
+            <button class="btn" onclick="submitQuiz()">Next</button>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
+
+
+<!--   <ul class="options">
+        <li><label><input class="inputs" type="radio" name="q1"> <span></span></label></li>
+        <li><label><input class="inputs" type="radio" name="q1"> <span></span></label></li>
+        <li><label><input class="inputs" type="radio" name="q1"> <span></span></label></li>
+        <li><label><input class="inputs" type="radio" name="q1"> <span></span></label></li>
+      </ul> -->
